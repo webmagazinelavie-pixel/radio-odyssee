@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-obsidian text-ivory font-body antialiased;
+}
+
+.card {
+  @apply rounded-2xl border border-slate/60 bg-charcoal/50 p-5;
+}
